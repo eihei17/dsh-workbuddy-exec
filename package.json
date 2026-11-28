@@ -1,0 +1,23 @@
+{
+  "name": "dsh-workbuddy-exec",
+  "version": "0.1.0",
+  "description": "DSH plugin: run one WorkBuddy (CodeBuddy CLI) turn and report tokens, credit, file changes, and a run record.",
+  "type": "module",
+  "main": "index.js",
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "workbuddy",
+    "codebuddy"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
